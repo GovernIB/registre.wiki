@@ -14,5 +14,3 @@ Podem trobar més informació de Registre classificada en els següents punts:<b
 * <a href="http://sourceforge.net/projects/registre/ target="_blanc">Projecte Sourceforge</a>
 
 
-Enviau les vostres dubtes o problemes a [[img src=Otaemail.jpg alt=OTAEMail]]
-
