@@ -10,7 +10,6 @@ Podem trobar més informació de Registre classificada en els següents punts:<b
 * [[Comitè del Producte]]
 * [[Desenvolupadors]]
 * [[Instal·lació]]
-* [Referències]
-* <a href="http://sourceforge.net/projects/registre/ target="_blanc">Projecte Sourceforge</a>
+* [[Referències]]
 
 
