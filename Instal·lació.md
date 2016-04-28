@@ -13,8 +13,8 @@ Màquina Virtual
 En aquest cas, ja és una instal·lació completa de Registre realitzada en una [Màquina Virtual](http://ca.wikipedia.org/wiki/M%C3%A0quina_virtual). Aquest sistema ofereix un Sistema Operatiu Linux (distribució Ubuntu 12), amb un entorn ja preconfigurat de desenvolupament (eines com java i ant) i producció (PostgreSQL i JBOSS).<br>
 Podeu trobar aquestes màquines virtual en la [zona de binaris de Registre](https://github.com/GovernIB/registre/tree/binaris) en la següent ruta /registre-x.y/registre-x.y.z/vmware/ubuntu/. És molt recomanable llegir el document readme_ca.txt que trobareu en aquest directori ja que aquí s'explica com posar en marxa la màquina virtual.
 
-<a href="https://raw.githubusercontent.com/GovernIB/registre/binaris/projectinfo_Attachments/screenshots/attachment/mv_registre3.png" target="_blank">
-<img src="https://raw.githubusercontent.com/GovernIB/registre/binaris/projectinfo_Attachments/screenshots/attachment/mv_registre3_thumb.png"/>
+<a href="https://github.com/GovernIB/registre/raw/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/mv_registre3.png" target="_blank">
+<img src="https://github.com/GovernIB/registre/raw/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/mv_registre3_thumb.png"/>
 
 
 Binari EAR
