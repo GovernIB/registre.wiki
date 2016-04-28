@@ -7,8 +7,7 @@ Podem trobar més informació de Registre classificada en els següents punts:<b
 
 * [[Introducció]]
 * [[Documentació]]
-* <a href="http://sourceforge.net/p/registre/discussion/1149313/" target="_blank">FAQ</a>
-* [Comitè del Producte]
+* [[Comitè del Producte]]
 * [Desenvolupadors]
 * [Instal·lació]
 * [Referències]
