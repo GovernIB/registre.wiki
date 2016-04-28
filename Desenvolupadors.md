@@ -1,4 +1,4 @@
-[Home]
+[[Home]]
 
 Pels productes del KitAnibal existeixen dos documents que detallen la forma de desenvolupar en aquestes aplicacions. El documents són:
 
