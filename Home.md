@@ -5,8 +5,8 @@ Registre forma part del que s'ha anomenat el KitAnibal format pel següent conju
 
 Podem trobar més informació de Registre classificada en els següents punts:<br>
 
-* [Introducció]
-* [Documentació]
+* [[Introducció]]
+* [[Documentació]]
 * <a href="http://sourceforge.net/p/registre/discussion/1149313/" target="_blank">FAQ</a>
 * [Comitè del Producte]
 * [Desenvolupadors]
