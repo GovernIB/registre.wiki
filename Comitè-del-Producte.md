@@ -18,4 +18,4 @@ Integrants del Comitè
 <B>[Ajuntament de Sta. Margalida](http://www.ajsantamargalida.net)</B> | &nbsp;
 <B>[Ajuntament de Felanitx](http://www.felanitx.org)  | &nbsp;
 <B>[Ajuntament d'Inca](http://www.incaciutat.com)  | &nbsp;
-<B>[ Fundacio IBIT](http://www.ibit.org)</B> | &nbsp;
+<B>[ Fundació BIT](http://www.fundaciobit.org)</B> | &nbsp;
