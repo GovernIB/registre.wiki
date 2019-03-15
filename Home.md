@@ -11,5 +11,5 @@ Podem trobar més informació de Registre classificada en els següents punts:<b
 * [[Desenvolupadors]]
 * [[Instal·lació]]
 * [[Referències]]
-
+* [[Captures de pantalla]]
 
